@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balaji Thread Bangles</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <style>
+    body {
+      background-color: black;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .nav-link:hover {
+      transform: scale(1.2);
+      transition: all 0.3s ease;
+    }
+
+
+    .img-hover {
+      overflow: hidden;
+    }
+
+    .img-hover img {
+      transition: transform 0.5s ease;
+    }
+
+    .img-hover:hover img {
+      transform: scale(1.1);
+    }
+
+    .heart {
+      color: red;
+      font-size: 24px;
+    }
+
+    /* Dropdown hover */
+    .nav-item.dropdown:hover .dropdown-menu {
+      display: block;
+      margin-top: 0;
+      background-color: white;
+    }
+
+    .hero-video{
+    width:100%;
+    height:auto;
+    max-height:600px;
+    object-fit:cover;
+}
+
+
+
+@media (max-width:768px){
+
+    .navbar-nav{
+        text-align:center;
+    }
+
+    .nav-link{
+        margin:8px 0;
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    h3{
+        font-size:1.4rem;
+    }
+
+    h4{
+        font-size:1.2rem;
+    }
+
+}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark sticky-top">
+    <div class="container">
+      <a href="#" class="navbar-brand">
+        <strong style="color: orange;">Srinadh Thread Bangles</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mynav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="collections.html" id="collectionsDropdown" role="button">
+              Collections
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="collectionsDropdown">
+              <li><a class="dropdown-item" href="#bridal">Bridal Wear</a></li>
+              <li><a class="dropdown-item" href="#casual">Casual Wear</a></li>
+              <li><a class="dropdown-item" href="#festive">Festive Wear</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+         
+
+          <li class="nav-item"><a href="cart.html" class="nav-link"><i class="fa-solid fa-cart-arrow-down"></i></a></li>
+     
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <div class="bg-dark">
+    <h3 class="text-center mb-4 text-white">Beautiful Thread Bangles</h3>
+    <video autoplay loop muted class="hero-video d-block w-100 img-fluid">
+      <source src="source.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <h3 class="text-center heart text-white mt-3">Made with &#10084;</h3>
+
+  <!-- Best Sellers -->
+  <h3 class="text-center text-decoration-underline m-4 text-white">Best Sellers</h3>
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-12 col-md-4 mb-3 img-hover">
+        <img src="https://i.pinimg.com/originals/a3/62/f7/a362f764a9918e6258608d391f0016e8.jpg" class="img-fluid rounded" alt="Image 1">
+      </div>
+      <div class="col-12 col-md-4 mb-3 img-hover">
+        <img src="https://i.etsystatic.com/37113230/r/il/8624a0/5614819334/il_fullxfull.5614819334_lmzl.jpg" class="img-fluid rounded" alt="Image 2">
+      </div>
+      <div class="col-12 col-md-4 mb-3 img-hover">
+        <img src="https://m.media-amazon.com/images/I/91FM8Jug36S._AC_UY1100_.jpg" class="img-fluid rounded" alt="Image 3">
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-12 col-md-4 mb-3 img-hover">
+        <img src="https://i.etsystatic.com/27679253/r/il/92ff85/2989580741/il_fullxfull.2989580741_bp3u.jpg" class="img-fluid rounded" alt="Image 4">
+      </div>
+      <div class="col-12 col-md-4 mb-3 img-hover">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2023/5/306638727/QT/CY/UZ/48001859/handmade-silk-thread-bangles-set.jpg" class="img-fluid rounded" alt="Image 5">
+      </div>
+      <div class="col-12 col-md-4 mb-3 img-hover">
+        <img src="https://i.pinimg.com/originals/e1/48/af/e148afa930ffab077b629fd02545131d.jpg" class="img-fluid rounded" alt="Image 6">
+      </div>
+    </div>
+  </div>
+
+  <!-- Categories -->
+
+  <h3 class="text-center m-4 p-4 text-white m-3">Categories</h3>
+
+<div class="container">
+    <div class="row g-4">
+
+        <!-- Bridal -->
+        <div class="col-12 col-md-4 text-center">
+            <h4 class="text-decoration-underline text-white mb-3">
+                Bridal Wear
+            </h4>
+
+            <img src="https://i.etsystatic.com/37113230/r/il/d0e578/5935858896/il_1080xN.5935858896_4vpp.jpg"
+                 class="img-fluid rounded"
+                 alt="Bridal Wear">
+
+            <button class="btn btn-light rounded-4 mt-3">
+                <a href="collections.html"
+                   class="text-decoration-none text-dark">
+                    See More
+                </a>
+            </button>
+        </div>
+
+        <!-- Festive -->
+        <div class="col-12 col-md-4 text-center">
+            <h4 class="text-decoration-underline text-white mb-3">
+                Festive Wear
+            </h4>
+
+            <img src="https://i.etsystatic.com/27679253/r/il/92ff85/2989580741/il_fullxfull.2989580741_bp3u.jpg"
+                 class="img-fluid rounded"
+                 alt="Festive Wear">
+
+            <button class="btn btn-light rounded-4 mt-3">
+                <a href="collections.html"
+                   class="text-decoration-none text-dark">
+                    See More
+                </a>
+            </button>
+        </div>
+
+        <!-- Daily -->
+        <div class="col-12 col-md-4 text-center">
+            <h4 class="text-decoration-underline text-white mb-3">
+                Daily Wear
+            </h4>
+
+            <img src="https://i.pinimg.com/originals/e5/d0/c1/e5d0c17d490b149ed581443b3928b226.png"
+                 class="img-fluid rounded"
+                 alt="Daily Wear">
+                 <br><br> <br> <br>
+
+            <button class="btn btn-light rounded-4 mt-3">
+                <a href="collections.html"
+                   class="text-decoration-none text-dark">
+                    See More
+                </a>
+            </button>
+        </div>
+
+    </div>
+</div>
+  <!-- Customize Section -->
+  <h3 class="text-center text-white mt-5">Want Something Unique?</h3>
+  <p class="text-center text-white">Create your dream bangles with your preferred colors, size, stones, pearls, and design.</p>
+  <div class="d-flex justify-content-center align-items-center">
+   <a href="contact.html" class="text-dark"><button class="btn rounded-4 bg-light">Customize Now</button></a> 
+  </div>
+
+  <!-- Reviews -->
+  <h3 class="text-center mt-5 p-3 text-white">What Our Customers Say</h3>
+  <p class="text-center mt-3 text-white">⭐⭐⭐⭐⭐ The bangles are beautiful and exactly as shown in the pictures.</p>
+  <p class="text-center mt-3 text-white">⭐⭐⭐⭐⭐ Perfect quality and fast delivery. Highly recommended!</p>
+  <p class="text-center mt-3 text-white">⭐⭐⭐⭐⭐ Customized bangles matched my wedding outfit perfectly.</p>
+
+  <!-- Shop Now -->
+  <h3 class="text-center mt-5 text-white">Add a Touch of Tradition to Your Style</h3>
+  <p class="text-center mt-3 text-white">Explore our latest collection and find the perfect silk thread bangles for every occasion.</p>
+  <div class="d-flex justify-content-center align-items-center mb-5">
+    <button class="btn rounded-4 bg-light">Shop Now</button>
+  </div>
+
+  <!-- Footer -->
+ <footer class="bg-dark text-white pt-4 pb-3">
+    <div class="container">
+        <div class="row">
+
+            <!-- Company Info -->
+            <div class="col-md-4 mb-3">
+                <h4>Balaji Thread Bangles</h4>
+                <p>
+                    Handmade silk thread bangles crafted with elegance and tradition.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="collections.html" class="text-white text-decoration-none">Collections</a></li>
+                    <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+                    <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-md-4 mb-3">
+                <h5>Contact Us</h5>
+
+                <p class="mb-1">
+                    📞 +91 12345 09876
+                </p>
+
+                <p class="mb-1">
+                    ✉️ srinadhthreadbangles@gmail.com
+                </p>
+
+                <p>
+                    📍 Hyderabad, Telangana
+                </p>
+            </div>
+
+        </div>
+
+        <hr class="border-light">
+
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 Balaji Thread Bangles. All Rights Reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+<!------------------------------------------------------------------->
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
